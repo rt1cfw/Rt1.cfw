@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روابط التواصل</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2d004d 0%, #1a0033 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #a855f7;
+            margin-bottom: 15px;
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-card {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+        }
+
+        .link-card:hover {
+            background: #a855f7;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(168, 85, 247, 0.4);
+        }
+
+        .link-card span {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: normal;
+            color: #d8b4fe;
+            margin-top: 5px;
+        }
+
+        .link-card:hover span {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- يمكنك وضع رابط صورتك هنا في src -->
+        <img src="https://via.placeholder.com/100/a855f7/ffffff?text=RT1" alt="Logo" class="profile-img">
+        
+        <h1>RT1 Links</h1>
+
+        <div class="links-wrapper">
+            
+            <!-- حساب السيرفر -->
+            <a href="https://discord.gg/rt1" class="link-card" target="_blank">
+                سيرفر الديسكورد الرسمي
+                <span>حساب السيرفر العام (RT1)</span>
+            </a>
+
+            <!-- الحساب الشخصي -->
+            <a href="https://discord.gg/sxbXEpCe" class="link-card" target="_blank">
+                ديسكورد التواصل الشخصي
+                <span>رابط حسابي الخاص</span>
+            </a>
+
+            <!-- الموقع -->
+            <a href="https://rt1cfw.com/store.html" class="link-card" target="_blank">
+                موقع السيرفر
+                <span>المتجر والخدمات</span>
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
